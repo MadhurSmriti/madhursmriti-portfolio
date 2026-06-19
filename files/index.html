@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madhursmriti — Writing</title>
+<meta name="description" content="Poetry, essays, and narrative nonfiction by Madhursmriti. Author of Amor Fati.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- grain overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- the bird, flies once on load -->
+<svg class="bird-flight" viewBox="0 0 868 1364" aria-hidden="true">
+  <path class="bird-path" d="M210 590 Q 260 560 300 600 Q 340 615 380 645 Q 420 665 460 575 Q 490 600 510 650 Q 540 700 600 770 Q 640 820 680 800 Q 600 860 540 870 Q 460 900 380 910 Q 300 925 220 960 Q 160 990 100 1060 L 175 985 Q 240 935 300 905" />
+</svg>
+
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="wordmark" href="#top">Madhursmriti</a>
+    <nav class="main-nav">
+      <a href="#essays">Essays</a>
+      <a href="#amor-fati">Amor Fati</a>
+      <a href="#about">About</a>
+      <a href="https://medium.com/@madhursmriti8" target="_blank" rel="noopener" class="nav-cta">Medium ↗</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+  <a href="#essays">Essays</a>
+  <a href="#amor-fati">Amor Fati</a>
+  <a href="#about">About</a>
+  <a href="https://medium.com/@madhursmriti8" target="_blank" rel="noopener">Medium ↗</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <p class="hero-eyebrow">Poetry &amp; essays</p>
+    <h1 class="hero-line">Getting drunk<br> is expensive,<br><em>so I write.</em></h1>
+    <p class="hero-sub">Author of <em>Amor Fati</em> — a five-part collection on love, loss, and what's left after both. Essayist on exhaustion, faith, and the unbreakable, ordinary kind of human.</p>
+    <div class="hero-actions">
+      <a href="#amor-fati" class="btn btn-primary">Read about the book</a>
+      <a href="#essays" class="btn btn-ghost">Browse the essays</a>
+    </div>
+  </div>
+  <div class="hero-mark" aria-hidden="true">
+    <svg viewBox="0 0 868 1364" class="hero-bird">
+      <path d="M210 590 Q 260 560 300 600 Q 340 615 380 645 Q 420 665 460 575 Q 490 600 510 650 Q 540 700 600 770 Q 640 820 680 800 Q 600 860 540 870 Q 460 900 380 910 Q 300 925 220 960 Q 160 990 100 1060 L 175 985 Q 240 935 300 905" />
+    </svg>
+  </div>
+</section>
+
+<!-- ESSAYS -->
+<section class="essays" id="essays">
+  <div class="section-inner">
+    <p class="section-eyebrow">Nonfiction</p>
+    <h2 class="section-title">Essays &amp; notes</h2>
+    <p class="section-lede">Personal and cultural writing, published on Medium. On exhaustion that sleep doesn't fix, on rituals we inherit and the ones we choose, on why anyone writes at all.</p>
+
+    <div class="essay-grid" id="essayGrid">
+      <!-- populated by js/essays.js -->
+    </div>
+
+    <a href="https://medium.com/@madhursmriti8" target="_blank" rel="noopener" class="see-all">
+      Read the full archive on Medium <span>↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- AMOR FATI -->
+<section class="amor-fati" id="amor-fati">
+  <div class="af-intro">
+    <p class="section-eyebrow on-dark">Debut poetry collection</p>
+    <h2 class="af-title">Amor Fati</h2>
+    <p class="af-tagline">love of fate</p>
+    <p class="af-blurb">They say love is simple, but I found it to be a quiet war and a sudden peace all at once. Forty-one poems across five parts, tracing one arc: the long winter before someone arrives, the golden hour of being known, the break, and the slow, stubborn work of coming back to spring.</p>
+    <div class="af-buy">
+      <a href="#" class="btn btn-primary btn-light">Get the book</a>
+      <span class="af-buy-note">Paperback &amp; ebook · priced for accessibility</span>
+    </div>
+  </div>
+
+  <!-- the arc / spine -->
+  <div class="arc-spine" id="arcSpine">
+    <div class="arc-track" aria-hidden="true"></div>
+
+    <article class="arc-part" data-part="1">
+      <div class="arc-marker"><span class="arc-num">I</span></div>
+      <div class="arc-content">
+        <p class="arc-label">The Winter of Solitude</p>
+        <p class="arc-desc">Before any of it. The mask polished by survival, the glass brimming with emptiness, a man who didn't know he was waiting.</p>
+        <blockquote class="arc-sample">I was full of everything except feeling<br>a glass brimming with emptiness,<br>unspilled, untouched, unseen.</blockquote>
+        <p class="arc-source">— from "The Quiet Before"</p>
+      </div>
+    </article>
+
+    <article class="arc-part" data-part="2">
+      <div class="arc-marker"><span class="arc-num">II</span></div>
+      <div class="arc-content">
+        <p class="arc-label">The First Thaw</p>
+        <p class="arc-desc">A rainbow cracking the grey. The smallest secret your heart is too clumsy to hide. Magic, returning to the ordinary.</p>
+        <blockquote class="arc-sample">No shore remembers me.<br>No harbour calls me home.<br>And yet one beam of light<br>still cuts through the dark —<br>steady, unwavering,<br>her.</blockquote>
+        <p class="arc-source">— from "Lighthouse"</p>
+      </div>
+    </article>
+
+    <article class="arc-part" data-part="3">
+      <div class="arc-marker"><span class="arc-num">III</span></div>
+      <div class="arc-content">
+        <p class="arc-label">The Golden Hour</p>
+        <p class="arc-desc">Weightless. Two silhouettes stitched beneath the clouds. A bench at the end of time, and the brief, total belief that none of it could break.</p>
+        <blockquote class="arc-sample">It is only you and I,<br>sitting in the hush of twilight's gentle hum,<br>watching life settle like dusk onto our shoulders.</blockquote>
+        <p class="arc-source">— from "A Bench at the End of Time"</p>
+      </div>
+    </article>
+
+    <article class="arc-part" data-part="4">
+      <div class="arc-marker"><span class="arc-num">IV</span></div>
+      <div class="arc-content">
+        <p class="arc-label">The Fracture</p>
+        <p class="arc-desc">Even soft things break. The word "never," echoing. Love thrown like lightning at something that turned out to be stone.</p>
+        <blockquote class="arc-sample">You were the best thing<br>and the worst ache<br>I will ever know.</blockquote>
+        <p class="arc-source">— from "A Perfect Hurt"</p>
+      </div>
+    </article>
+
+    <article class="arc-part" data-part="5">
+      <div class="arc-marker"><span class="arc-num">V</span></div>
+      <div class="arc-content">
+        <p class="arc-label">The Echo</p>
+        <p class="arc-desc">Sixteen poems of distance, ache, and the long walk back. Not forgetting — remembering without breaking. A seed, still green, waiting for spring.</p>
+        <blockquote class="arc-sample">I will heal like flowers do —<br>from the root,<br>slow and inevitable.</blockquote>
+        <p class="arc-source">— from "When Spring Returns, I Will Be Ready"</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="af-closing">
+    <p class="af-closing-line">"For you, a million times over."</p>
+    <a href="#" class="btn btn-primary btn-light">Read the full collection</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="section-inner about-inner">
+    <div class="about-text">
+      <p class="section-eyebrow">About</p>
+      <h2 class="section-title">Two disciplines, one habit</h2>
+      <p>I'm a writer and a fourth-semester Robotics &amp; AI student — which means most days I'm somewhere between a radar simulation and a half-finished stanza. I didn't plan it that way; it's just where the curiosity kept pointing.</p>
+      <p>The essays come from the same place the poems do: a need to put language around things that don't otherwise hold still — exhaustion, faith, the strange math of staying close to someone without losing yourself. <em>Amor Fati</em> is the longest version of that — forty-one poems, five parts, one shape: winter, thaw, gold, break, and the long walk back to spring.</p>
+      <p>I write because the alternative is more expensive.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-word">Madhursmriti</p>
+    <div class="footer-links">
+      <a href="https://medium.com/@madhursmriti8" target="_blank" rel="noopener">Medium</a>
+      <a href="#amor-fati">Amor Fati</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+  <p class="footer-fine">Built with care. Words &amp; poems © Madhursmriti.</p>
+</footer>
+
+<script src="js/essays.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
